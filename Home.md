@@ -65,3 +65,11 @@ var value1 = testConfiguration.TestPropertyOne;
 var value2 = testConfiguration.TestPropertyTwo;
 var value3 = testConfiguration.TestPropertyThree;
 ```
+
+# Installation
+
+ConfigurationAssist is currently available on NuGet.
+```
+PM> Install-Package ConfigurationAssist
+```
+It currently supports the .NET Framework 3.5+
