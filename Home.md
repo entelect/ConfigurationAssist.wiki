@@ -1,0 +1,67 @@
+# Description
+
+Currently ConfigurationAssist only support ConfigurationSections (not ConfigurationGroups). 
+
+Its often convenient to split app/web.config keys into logical groupings. This is where Configuration Sections come in handy. Its long supported feature of .Net but can be a little tedious if you want to strongly type the section.
+
+ConfigurationAssist is here to help remove the CRUD involved in using config sections on strongly typed object.
+
+# Example
+
+Below is an example of a Configuration Section in an app.config.
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <configSections>
+    <section name="TestProperties" type="CodeSandboxConfigAssistTests.TestConfiguration, CodeSandboxConfigAssistTests" />
+  </configSections>
+
+  <TestProperties
+    testPropertyOne="one"
+    testPropertyTwo="two"
+    testPropertyThree="three"/>
+  
+</configuration>
+```
+As you can see here we have a configuration section called TestProperties. The type is the fully namespaced reference to the configuration class to be used along with the assembly that class belongs too.
+
+To set up this class we merely add the ConfigurationAssist reference to that project, then create the class as shown below:
+
+```C#
+using System.Configuration;
+using ConfigurationAssist.CustomAttributes;
+
+namespace CodeSandboxConfigAssistTests
+{
+    [ConfigurationSectionItem("TestProperties")]
+    public class TestConfiguration: ConfigurationSection
+    {
+        [ConfigurationProperty("testPropertyOne")]
+        public string TestPropertyOne { get; set; }
+
+        [ConfigurationProperty("testPropertyTwo")]
+        public string TestPropertyTwo { get; set; }
+
+        [ConfigurationProperty("testPropertyThree")]
+        public string TestPropertyThree { get; set; }
+    }
+}
+```
+
+There are three things to keep in mind here:
+* The class attribute is found in our project ConfigurationAssist.CustomAttributes.ConfigurationSectionItem
+* The class MUST inherit from System.Configurations.ConfigurationSection
+* The properties must have the System.Configurations.ConfigurationProperty set referencing the attribute names from the config.
+
+That's it, the class is configured, now all we need to do is query it out. There is an Interface for this for if you want to use injection. In the example below though, I will just strongly reference a new instance of it.
+
+To retrieve your configuration settings:
+```C#
+var configAssistant = new ConfigurationAssist.ConfigurationAssist();
+var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>();
+
+var value1 = testConfiguration.TestPropertyOne;
+var value2 = testConfiguration.TestPropertyTwo;
+var value3 = testConfiguration.TestPropertyThree;
+```
