@@ -59,7 +59,12 @@ That's it, the class is configured, now all we need to do is query it out. There
 To retrieve your configuration settings:
 ```C#
 var configAssistant = new ConfigurationAssist.ConfigurationAssist();
+
+//If you have the ConfigurationSectionItem applied you can just call it like this
 var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>();
+
+//If you didn't apply a ConfigurationSectionItem then you can specify the section name
+var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>("TestProperties");
 
 var value1 = testConfiguration.TestPropertyOne;
 var value2 = testConfiguration.TestPropertyTwo;
@@ -73,3 +78,7 @@ ConfigurationAssist is currently available on NuGet.
 PM> Install-Package ConfigurationAssist
 ```
 It currently supports the .NET Framework 3.5+
+
+# Upcoming
+
+Next to implement is the ability to map the name of your configuration class to the section name automatically. That way there won't be a need to ever apply ConfigurationSectionItem unless you want a different class name to the section name.
