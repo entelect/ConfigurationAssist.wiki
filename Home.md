@@ -34,6 +34,9 @@ using ConfigurationAssist.CustomAttributes;
 
 namespace CodeSandboxConfigAssistTests
 {
+    //Note this below attribute it now only necessary if the configuration section has 
+    //a different name to your class. If you class name is exactly the same as the section
+    //it will automatically map it.
     [ConfigurationSectionItem("TestProperties")]
     public class TestConfiguration: ConfigurationSection
     {
@@ -81,4 +84,4 @@ It currently supports the .NET Framework 3.5+
 
 # Upcoming
 
-Next to implement is the ability to map the name of your configuration class to the section name automatically. That way there won't be a need to ever apply ConfigurationSectionItem unless you want a different class name to the section name.
+Not sure yet.
