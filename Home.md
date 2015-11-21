@@ -14,6 +14,8 @@ I have set up some basic examples and explanations in the sub pages:
 
 [2. Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Grouped)
 
+[Non-String Values](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Non-String-Values)
+
 # Features
 
 * Strongly typeing a class to a configuration section see: [1. Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Simple)
