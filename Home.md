@@ -14,6 +14,15 @@ I have set up some basic examples and explanations in the sub pages:
 
 [2. Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Grouped)
 
+# Features
+
+Strongly typeing a class to a configuration section see: [1. Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Simple)
+
+Support for section groups, see: [2. Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Grouped)
+
+Support for property types other than string (primitive types) i.e. int, decimal, etc. see: [1. Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Simple)
+
+
 # Installation
 
 ConfigurationAssist is currently available on NuGet.
