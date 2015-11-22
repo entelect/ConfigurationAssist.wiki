@@ -80,11 +80,11 @@ string name = configuration.Name;
 long maxValue = configuration.MaxValue;
 ```
 
-### 4. Custom Types
+## 4. Custom Types
 
 This is where we create our configuration inherited from ConfigurationSettings, and tightly tie the type to our type and assembly. For an example on this please view our wiki page [Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple)
 
 
-### 5. App Settings
+## 5. App Settings
 
 Though this is not section in the same way the others are, this type uses the AppSettingsExtractionStrategy to extract the settings. An example can be found on the wiki page [AppSettings](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/AppSettings)
