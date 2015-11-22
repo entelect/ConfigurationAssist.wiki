@@ -38,3 +38,44 @@ var configuration = configAssist.ExtractSettings<ValueKeySectionConfiguration>(n
 string name = configuration.Name;
 long maxValue = configuration.MaxValue;
 ```
+
+## 2. DictionarySectionHandler
+
+The dictionary section handler is almost identical to the NameValueSectionHandler, except the underlying object is a HashTable. This means much better performance when there are a large number of keys. As such, I'm not going to explain the implmentation other than you type your section to the **System.Configuration.DictionarySectionHandler**, and you will use the **DictionarySectionHandlerExtractionStrategy** to extract the information.
+
+## 3. SingleTagSectionHandler
+
+This section handler is similar to the custom strongly named type from our (sections - simple) example, except you still don't need to have your config inherit from the ConfigurationSection class. Not this type allows you to use xml attributes for your property values. Below is a full example:
+
+```xml
+<configuration>
+  <configSections>
+    <section name="SingleTagSectionConfiguration" type="System.Configuration.SingleTagSectionHandler"/>
+  </configSections>
+
+  <SingleTagSectionConfiguration
+    Name="MyConfigSection"
+    MaxValue="1000000000" />
+</configuration>
+```
+
+Next we create our config. Once again I'm going to name the config and its properties exactly the same as in the configuration file so we don't need to perform mapping. We also don't need to inherit from ConfigurationSettings for this type.
+
+```C#
+public class SingleTagSectionConfiguration
+{
+  public string Name { get; set; }
+  public long MaxValue { get; set; }
+}
+```
+
+Finally we use an extraction strategy to extract our settings. In this case we will use SingleTagSectionHandlerExtractionStrategy. Its interesting to note that the SingleTag actually binds to a HashTable object. So you could also use the DictionarySectionHanderExtractionStrategy if you want. We did create the SingleTag one though. If you inspect the code however you will see that it just wraps the dictionary strategy.
+
+```C#
+var configAssist = new ConfigAssist();
+var configuration = configAssist.ExtractSettings<SingleTagSectionConfiguration>(new SingleTagSectionHandlerExtractionStrategy());
+
+//you can now read the values anyway you want. I'm just going to show they are typed.
+string name = configuration.Name;
+long maxValue = configuration.MaxValue;
+```
