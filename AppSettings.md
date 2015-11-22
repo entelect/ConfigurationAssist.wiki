@@ -49,7 +49,7 @@ public class TestConfigSettings
     public int TestIntValue { get; set; }
 
     //If the appSetting does not exist, we can get it to default. Note it will auto default to the primitive default
-    //but we can override the primitive default with our own as shown below. This requires that the ConfigerationProperty
+    //but we can override the primitive default with our own as shown below. This requires that the ConfigurationProperty 
     //name is set though.
     [ConfigurationProperty("minimumDiscount", DefaultValue = 33.33)]
     public decimal MinimumDiscount { get; set; }
