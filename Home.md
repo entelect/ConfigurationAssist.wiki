@@ -33,4 +33,14 @@ It currently supports the .NET Framework 3.5+
 
 # Upcoming
 
-Not sure yet.
+## AppSettings Mapping
+
+Next up we are going to add mapping for AppSettings. This will require a configuration class set up, or multiple classes set up. ConfigurationAssist will map the keys to the properties of the mentioned classes. It will also perform the conversion to the property type (provided they are primitives).
+
+## Config Section KeyValue Mapping
+
+Its also possible to use a configuration section as key/value pairs similar to how AppSettings works. I want to allow wiring those types of sections into the requested class object.
+
+## Cleaner Section Group Mapping
+
+Currently the recommended way to map a section group is to use the provided ```ConfigurationSectionItem(sectionName, sectionGroup)``` attribute. The down side with this is that it forces the developer to capture the section name. I want to make both the section name and the sectionGroup optional parameters. This means we can specify only the sectionGroup if we want, and the section Name will use the class name for mapping.
