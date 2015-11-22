@@ -1,25 +1,32 @@
 # Description
 
-Currently ConfigurationAssist only support ConfigurationSections (not ConfigurationGroups). 
+Currently ConfigurationAssist supports the following:
+Mapping AppSettings to Config Classes
+Mapping Config Sections to strongly typed Config Classes
+Mapping Config Sections in Groups to strongly typed Config Classes
 
 Its often convenient to split app/web.config keys into logical groupings. This is where Configuration Sections come in handy. Its long supported feature of .Net but can be a little tedious if you want to strongly type the section.
 
 ConfigurationAssist is here to help remove the CRUD involved in using config sections on strongly typed object.
+It will also allow mapping to the keys in AppSetting and remove the tedium of converting the keys to other primitive types.
 
 # How to use it
 
 I have set up some basic examples and explanations in the sub pages:
 
-[1. Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Simple)
+[AppSettings](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/AppSettings)
 
-[2. Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Grouped)
+[Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple)
+
+[Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Grouped)
 
 [Non-String Values](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Non-String-Values)
 
 # Features
 
-* Strongly typeing a class to a configuration section see: [1. Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Simple)
-* Support for section groups, see: [2. Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/1.-Sections---Grouped)
+* Mapping configuration classes to AppSettings, see: [AppSettings](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/AppSettings)
+* Strongly typeing a class to a configuration section see: [Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple)
+* Support for section groups, see: [Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Grouped)
 * Support for property types other than string (primitive types) i.e. int, decimal, etc. see: [Non-String Values](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Non-String-Values)
 
 
@@ -32,10 +39,6 @@ PM> Install-Package ConfigurationAssist
 It currently supports the .NET Framework 3.5+
 
 # Upcoming
-
-## AppSettings Mapping
-
-Next up we are going to add mapping for AppSettings. This will require a configuration class set up, or multiple classes set up. ConfigurationAssist will map the keys to the properties of the mentioned classes. It will also perform the conversion to the property type (provided they are primitives).
 
 ## Config Section KeyValue Mapping
 
