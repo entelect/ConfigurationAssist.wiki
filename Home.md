@@ -23,14 +23,6 @@ I have set up some basic examples and explanations in the sub pages:
 
 [Non-String Values](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Non-String-Values)
 
-# Features
-
-* Mapping configuration classes to AppSettings, see: [AppSettings](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/AppSettings)
-* Strongly typeing a class to a configuration section see: [Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple)
-* Support for section groups, see: [Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Grouped)
-* Support for property types other than string (primitive types) i.e. int, decimal, etc. see: [Non-String Values](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Non-String-Values)
-
-
 # Installation
 
 ConfigurationAssist is currently available on NuGet.
