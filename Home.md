@@ -3,11 +3,11 @@
 Currently ConfigurationAssist supports the following:
 
 * Mapping AppSettings to Config Classes
-* Mapping Config Sections in Groups to the below types
-* Mapping Config Sections to custom ConfigurationSection typed Config Classes
-* Mapping Config Sections that use NameValueSectionHandler
-* Mapping Config Sections that use DictionarySectionHandler
-* Mapping Config Sections that use SingleTagSectionHandler
+* Mapping Config Sections in Groups to the below types:
+ * Mapping Config Sections to custom ConfigurationSection typed Config Classes
+ * Mapping Config Sections that use NameValueSectionHandler
+ * Mapping Config Sections that use DictionarySectionHandler
+ * Mapping Config Sections that use SingleTagSectionHandler
 
 Its often convenient to split app/web.config keys into logical groupings. This is where Configuration Sections come in handy. Its long supported feature of .Net but can be a little tedious if you want to strongly type the section.
 
