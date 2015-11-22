@@ -4,7 +4,7 @@ We have added support for primitives other than string. Its been build to be as 
 
 To cast your value to a primitive simply set the type of that property to the primitive you want. i.e.:
 
-```
+```C#
 public class MyConfigSection : ConfigurationSection
 {
     [ConfigurationProperty("name")]
@@ -27,7 +27,7 @@ Built into the ConfigurationSection you can already specify defaults or failover
 
 Example: In this example we haven't specified the attributes in the configuration at all.
 
-```
+```C#
 public class TestGroupSection : ConfigurationSection
 {
     [ConfigurationProperty("nonNullableValue")]
