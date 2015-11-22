@@ -40,17 +40,19 @@ public class FileConfigSettings
 
 public class TestConfigSettings
 {
-    //If we want to map to a different name in the appSettings we must declare the ConfigurationProperty attribute
+    // If we want to map to a different name in the appSettings we must declare the 
+    // ConfigurationProperty attribute
     [ConfigurationProperty("testName")]
     public string TestName { get; set; }
 
-    //Note that the type will automatically convert from string to property type if possible (mostly for primitives)
+    // Note that the type will automatically convert from string to property type if 
+    // possible (mostly for primitives)
     [ConfigurationProperty("testIntValue")]
     public int TestIntValue { get; set; }
 
-    //If the appSetting does not exist, we can get it to default. Note it will auto default to the primitive default
-    //but we can override the primitive default with our own as shown below. This requires that the ConfigurationProperty 
-    //name is set though.
+    // If the appSetting does not exist, we can get it to default. Note it will auto default 
+    // to the primitive default but we can override the primitive default with our own as 
+    // shown below. This requires that the ConfigurationProperty name is set though.
     [ConfigurationProperty("minimumDiscount", DefaultValue = 33.33)]
     public decimal MinimumDiscount { get; set; }
 
