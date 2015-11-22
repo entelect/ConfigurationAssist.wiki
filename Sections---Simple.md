@@ -70,6 +70,7 @@ var configAssistant = new ConfigurationAssist.ConfigurationAssist();
 //If you have the ConfigurationSectionItem applied you can just call it like this
 //Obsolete - var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>();
 var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>(new CustomTypeSectionExtractionStrategy());
+
 //If you didn't apply a ConfigurationSectionItem then you can specify the section name
 //Obsolete - var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>("TestProperties");
 var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>(
