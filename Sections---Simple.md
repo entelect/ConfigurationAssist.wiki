@@ -68,10 +68,15 @@ To retrieve your configuration settings:
 var configAssistant = new ConfigurationAssist.ConfigurationAssist();
 
 //If you have the ConfigurationSectionItem applied you can just call it like this
-var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>();
-
+//Obsolete - var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>();
+var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>(new CustomTypeSectionExtractionStrategy());
 //If you didn't apply a ConfigurationSectionItem then you can specify the section name
-var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>("TestProperties");
+//Obsolete - var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>("TestProperties");
+var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>(
+    new CustomTypeSectionExtractionStrategy
+    {
+        FullSectionName = "TestProperties"
+    });
 
 var value1 = testConfiguration.TestPropertyOne;
 var value2 = testConfiguration.TestPropertyTwo;
