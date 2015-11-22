@@ -11,7 +11,7 @@ Currently ConfigurationAssist supports the following:
 
 Its often convenient to split app/web.config keys into logical groupings. This is where Configuration Sections come in handy. Its long supported feature of .Net but can be a little tedious if you want to strongly type the section.
 
-ConfigurationAssist is here to help remove the CRUD involved in using config sections on strongly typed objects.
+ConfigurationAssist is here to help remove the repetitiveness involved in using config sections on strongly typed objects.
 It will also allow mapping to the keys in AppSetting and remove the tedium of converting the keys to other primitive types.
 
 # How to use it
