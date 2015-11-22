@@ -62,10 +62,16 @@ public class TestConfigSettings
 }
 ```
 
-Finally to actually get our configurations we new up an instance of the ConfigurationAssist class (or inject IConfigurationAssist) The call the AppSettings<T>() method.
+Finally to actually get our configurations we new up an instance of the ConfigurationAssist class (or inject IConfigurationAssist) The call the ExtractSettings<T>() method or the [obsolete] AppSettings<T>() method.
 
 ```C#
 var configAssist = new ConfigurationAssist();
+
+//New Strategy Approach
+var fileConfig = configAssist.ExtractSettings<FileConfigSettings>(new AppSettingExtractionStrategy());
+var testConfig = configAssist.ExtractSettings<TestConfigSettings>(new AppSettingExtractionStrategy());
+
+//obsolete but still functional wrapper approach
 var fileConfig = configAssist.AppSettings<FileConfigSettings>();
 var testConfig = configAssist.AppSettings<TestConfigSettings>();
 
