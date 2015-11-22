@@ -31,7 +31,7 @@ public class ValueKeySectionConfiguration
 
 Nice and simple. Next we implement our extraction strategy to retrieve the settings.
 ```C#
-var configAssist = new ConfigAssist();
+var configAssist = new ConfigurationAssist();
 var configuration = configAssist.ExtractSettings<ValueKeySectionConfiguration>(new NameValueHandlerSectionExtractionStrategy());
 
 //you can now read the values anyway you want. I'm just going to show they are typed.
@@ -72,7 +72,7 @@ public class SingleTagSectionConfiguration
 Finally we use an extraction strategy to extract our settings. In this case we will use SingleTagSectionHandlerExtractionStrategy. Its interesting to note that the SingleTag actually binds to a HashTable object. So you could also use the DictionarySectionHanderExtractionStrategy if you want. We did create the SingleTag one though. If you inspect the code however you will see that it just wraps the dictionary strategy.
 
 ```C#
-var configAssist = new ConfigAssist();
+var configAssist = new ConfigurationAssist();
 var configuration = configAssist.ExtractSettings<SingleTagSectionConfiguration>(new SingleTagSectionHandlerExtractionStrategy());
 
 //you can now read the values anyway you want. I'm just going to show they are typed.
