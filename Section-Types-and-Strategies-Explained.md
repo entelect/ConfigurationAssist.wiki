@@ -45,7 +45,7 @@ The dictionary section handler is almost identical to the NameValueSectionHandle
 
 ## 3. SingleTagSectionHandler
 
-This section handler is similar to the custom strongly named type from our (sections - simple) example, except you still don't need to have your config inherit from the ConfigurationSection class. 
+This section handler is similar to the custom strongly named type from our [Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple) example, except you still don't need to have your config inherit from the ConfigurationSection class. 
 *Note* this type allows you to use xml attributes for your property values. Below is a full example:
 
 ```xml
