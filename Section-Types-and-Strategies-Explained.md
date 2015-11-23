@@ -1,6 +1,6 @@
 # Section Types and Strategies Explained
 
-When working with configuration sections .Net offers multiple ways of setting the underlying type. I'm going to explain the main implementations and how to use ConfigAssist to extract those settings.
+When working with configuration sections .Net offers multiple ways of setting the underlying type. I'm going to explain the main implementations and how to use ConfigurationAssist to extract those settings.
 
 ## 1. NameValueSectionHandler
 
