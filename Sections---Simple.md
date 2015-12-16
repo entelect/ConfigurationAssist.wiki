@@ -10,7 +10,7 @@ Below is an example of a Configuration Section in an app.config.
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
   <configSections>
-    <section name="TestProperties" type="CodeSandboxConfigAssistTests.TestConfiguration, CodeSandboxConfigAssistTests" />
+    <section name="TestProperties" type="System.Configuration.SingleTagSectionHandler" />
   </configSections>
 
   <TestProperties
@@ -55,9 +55,6 @@ namespace CodeSandboxConfigAssistTests
     }
 }
 ```
-
-There are three things to keep in mind here:
-This example uses what I call a CustomType extraction scenario. Here we have inherited from ConfigurationSection, and because of that we are now required to have the property attributes set. However if you set your type in config to instead be one of the built in handlers such as NameValueSectionHandler, DictionarySectionHandler or SignTagSectionHandler then the rules aren't as strict. Please review our section on [Section Types and Strategies Explained](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Section-Types-and-Strategies-Explained) for more details.
 
 * [Optional] The class attribute is found in our project ConfigurationAssist.CustomAttributes.ConfigurationSectionItem, it allows us to link the Class to a config section name if the section name is different to the class. If left off it will try resolve the mapping using the class name instead.
 
