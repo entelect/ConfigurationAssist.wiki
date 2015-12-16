@@ -48,6 +48,4 @@ To retrieve your configuration settings:
 ```C#
 var configAssistant = new ConfigurationAssist.ConfigurationAssist();
 var testProperties = configAssistant.ExtractSettings<TestProperties>();
-
-var configValueFour = testProperties.TestPropertyFour;
 ```
