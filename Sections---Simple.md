@@ -49,11 +49,5 @@ To retrieve your configuration settings:
 var configAssistant = new ConfigurationAssist.ConfigurationAssist();
 var testProperties = configAssistant.ExtractSettings<TestProperties>();
 
-var value1 = testProperties .TestPropertyOne;
-var value2 = testProperties .TestPropertyTwo;
-var value3 = testProperties .TestPropertyThree;
-
-//Below you can see the primitive types
-int intValue = testProperties .TestPropertyFour;
-decimal decimalValue = testProperties.testPropertyFiveAndHalf;
+var configValueFour = testProperties.TestPropertyFour;
 ```
