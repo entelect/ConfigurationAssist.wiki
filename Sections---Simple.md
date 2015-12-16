@@ -73,19 +73,12 @@ var configAssistant = new ConfigurationAssist.ConfigurationAssist();
 
 //If you have the ConfigurationSectionItem applied you can just call it like this
 //Obsolete - var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>();
-var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>(new CustomTypeSectionExtractionStrategy());
-
-//If you didn't apply a ConfigurationSectionItem then you can specify the section name
-//Obsolete - var testConfiguration = configAssistant.ConfigurationSection<TestConfiguration>("TestProperties");
-var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>(
-    new CustomTypeSectionExtractionStrategy
-    {
-        FullSectionName = "TestProperties"
-    });
+var testConfiguration = configAssistant.ExtractSettings<TestConfiguration>();
 
 var value1 = testConfiguration.TestPropertyOne;
 var value2 = testConfiguration.TestPropertyTwo;
 var value3 = testConfiguration.TestPropertyThree;
+
 //Below you can see the primitive types
 int intValue = testConfiguration.TestPropertyFour;
 decimal decimalValue = testConfiguration.testPropertyFiveAndHalf;
