@@ -35,17 +35,3 @@ ConfigurationAssist is currently available on NuGet.
 PM> Install-Package ConfigurationAssist
 ```
 It currently supports the .NET Framework 3.5+
-
-# Upcoming
-
-## TryExtractSettings<T>
-
-This act similar to TryParse where it will return a defaulted instance if an exception is thrown.
-
-## ExtractSettings<T> without specifying the strategy
-
-This will allow you call ExtractSettings and TryExtractSettings without specifying the extraction strategy. An underlying factory is responsible for figuring it out based on your type and whats in your configuration. The parameterized call will remain in place incase you want to use your own customized strategy.
-
-## Cleaner Section Group Mapping
-
-Currently the recommended way to map a section group is to use the provided ```ConfigurationSectionItem(sectionName, sectionGroup)``` attribute. The down side with this is that it forces the developer to capture the section name. I want to make both the section name and the sectionGroup optional parameters. This means we can specify only the sectionGroup if we want, and the section Name will use the class name for mapping.
