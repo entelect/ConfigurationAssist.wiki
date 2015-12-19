@@ -1,5 +1,7 @@
 # Description
 
+[UNDER RECONSTRUCTION] - Note that the wiki is in the process of being reworked as the simple scenarios are now even simpler than in the past. All information in this wiki is still relevant though, but the order and consistency may be off until we finish reworking it. - 2015-December-19
+
 Currently ConfigurationAssist supports the following:
 
 * Mapping AppSettings to Config Classes
