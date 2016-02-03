@@ -29,10 +29,10 @@ public class ValueKeySectionConfiguration
 }
 ```
 
-Nice and simple. Next we implement our extraction strategy to retrieve the settings.
+Nice and simple. Next we retrieve the settings.
 ```C#
 var configAssist = new ConfigurationAssist();
-var configuration = configAssist.ExtractSettings<ValueKeySectionConfiguration>(new NameValueHandlerSectionExtractionStrategy());
+var configuration = configAssist.ExtractSettings<ValueKeySectionConfiguration>();
 
 //you can now read the values anyway you want. I'm just going to show they are typed.
 string name = configuration.Name;
@@ -71,11 +71,11 @@ public class SingleTagSectionConfiguration
 }
 ```
 
-Finally we use an extraction strategy to extract our settings. In this case we will use SingleTagSectionHandlerExtractionStrategy. Its interesting to note that the SingleTag actually binds to a HashTable object. So you could also use the DictionarySectionHanderExtractionStrategy if you want. We did however create a SingleTagSectionHandlerExtractionStrategy though. If you inspect the code however you will see that it just wraps the DictionarySectionHanderExtractionStrategy.
+Now we extract our settings
 
 ```C#
 var configAssist = new ConfigurationAssist();
-var configuration = configAssist.ExtractSettings<SingleTagSectionConfiguration>(new SingleTagSectionHandlerExtractionStrategy());
+var configuration = configAssist.ExtractSettings<SingleTagSectionConfiguration>();
 
 //you can now read the values anyway you want. I'm just going to show they are typed.
 string name = configuration.Name;
@@ -84,9 +84,10 @@ long maxValue = configuration.MaxValue;
 
 ## 4. Custom Types
 
-This is where we create our configuration inherited from ConfigurationSettings, and tightly tie the sections type to our class type and assembly. For an example on this please view our wiki page [Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple)
+This is where we create our configuration inherited from ConfigurationSettings, and tightly tie the sections type to our class type and assembly. 
+--This Section is still under development and currently only caters for simple class types. We are adding the ability to use complex types, and the example will be shows when this section is ready.
 
 
 ## 5. App Settings
 
-Though this is not a section in the same way the others are, this type uses the AppSettingsExtractionStrategy to extract the settings. An example can be found on the wiki page [AppSettings](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/AppSettings)
+Though this is not a section in the same way the others are, this type uses the AppSettingsExtractionStrategy to extract the settings. An example can be found on the Basic Examples page.
