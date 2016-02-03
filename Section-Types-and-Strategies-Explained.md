@@ -85,7 +85,8 @@ long maxValue = configuration.MaxValue;
 ## 4. Custom Types
 
 This is where we create our configuration inherited from ConfigurationSettings, and tightly tie the sections type to our class type and assembly. 
---This Section is still under development and currently only caters for simple class types. We are adding the ability to use complex types, and the example will be shows when this section is ready.
+
+**This Section is still under development and currently only caters for simple class types. We are adding the ability to use complex types, and the example will be shows when this section is ready.**
 
 
 ## 5. App Settings
