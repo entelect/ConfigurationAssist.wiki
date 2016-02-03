@@ -41,7 +41,7 @@ long maxValue = configuration.MaxValue;
 
 ## 2. DictionarySectionHandler
 
-The dictionary section handler is almost identical to the NameValueSectionHandler, except the underlying object is a HashTable. This means much better performance when there are a large number of keys. As such, I'm not going to explain the implementation other than you type your section to the **System.Configuration.DictionarySectionHandler**, and you will use the **DictionarySectionHandlerExtractionStrategy** to extract the information.
+The dictionary section handler is almost identical to the NameValueSectionHandler, except the underlying object is a HashTable. This means much better performance when there are a large number of keys. As such, I'm not going to explain the implementation other than you type your section to the **System.Configuration.DictionarySectionHandler**.
 
 ## 3. SingleTagSectionHandler
 
