@@ -20,8 +20,6 @@ It will also allow mapping to the keys in AppSetting and remove the tedium of co
 
 I have set up some basic examples and explanations in the sub pages:
 
-[Sections - Simple](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Simple)
-
 [Sections - Grouped](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Sections---Grouped)
 
 [Non-String Values](https://github.com/JeremyBOB81/ConfigurationAssist/wiki/Non-String-Values)
