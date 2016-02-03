@@ -91,4 +91,4 @@ This is where we create our configuration inherited from ConfigurationSettings, 
 
 ## 5. App Settings
 
-Though this is not a section in the same way the others are, this type uses the AppSettingsExtractionStrategy to extract the settings. An example can be found on the Basic Examples page.
+Though this is not a section in the same way the others are the AppSettings can also be extracted. Note you can sub group your appsettings into multiple configuration classes. There is a simple example on the Basic Examples page.
